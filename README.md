@@ -1,12 +1,13 @@
 # Mi Primer Repositorio
 
-Hola! Este es mi primer repositorio en GitHub.
+¡Hola! Este es mi primer repositorio en GitHub.
 
 ## Sobre este proyecto
 
 Este repositorio fue creado para aprender a usar Git y GitHub.
+Aquí practicaré commits, ramas y Pull Requests.
 
-## Como contribuir
+## Cómo contribuir
 
 1. Haz un fork del repositorio
 2. Crea una rama con tu mejora
